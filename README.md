@@ -1,6 +1,6 @@
 # PRISMAFLOW Studio v1.0
 
-PRISMAFLOW Studio is a premium accessible colouring PWA built for all ages and all abilities. **Status: All 16 core features confirmed operational; `pnpm run verify` PASS.**
+PRISMAFLOW Studio is an accessible colouring PWA built for a wide range of users and access needs. **Verification snapshot:** the repository records all 16 core features as operational with `pnpm run verify` passing on 2026-05-16. That result is historical evidence for that verified state, not a timeless guarantee for later commits.
 
 ## Confirmed Built Features
 | # | Feature | Status |
@@ -35,9 +35,9 @@ PRISMAFLOW Studio is a premium accessible colouring PWA built for all ages and a
 - Tailwind CSS + shadcn/ui
 - Lucide React icons
 
-## Current State
-- **Build**: ✅ Passing (`tsc --noEmit` + `vite build`)
-- **Verify**: ✅ Passing (`typecheck` → `build` → `e2e` → `a11y`)
+## Verification Snapshot
+- **Build at last recorded verification**: ✅ Passing (`tsc --noEmit` + `vite build`)
+- **Verify at last recorded verification**: ✅ Passing (`typecheck` → `build` → `e2e` → `a11y`)
 - **Bundle**: ~76.4 kB gzipped JS + 12.5 kB CSS
 - **Precache**: 24 assets (374.86 KiB total)
 - **Last Verified**: 2026-05-16
