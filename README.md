@@ -1,5 +1,23 @@
 # PRISMAFLOW Studio v1.0
 
+<!-- SIRE-FLEET-STATUS:BEGIN -->
+## Current status (5 Dec 2026)
+
+_This section is generated from the repository and from a cloud capture run. It replaces older status text and is not a release certificate._
+
+| Item | Status |
+|---|---|
+| Latest commit on `main` | `92750e7` (2026-09-27): docs: scope verification claims to dated evidence |
+| Stack | react + vite |
+| Version (package.json) | 0.0.1 |
+| Open pull requests | 1. Newest: #15 2026-07-18 ci: add permanent PR and main verification |
+| Newer work | Some of the latest work may still be in open pull requests, not yet on this branch. |
+| Cloud capture | `prismaflow-studio`: Chromium phone-size (412×915) walkthrough 22 s + 4 screenshots; page errors 0, console errors 9 |
+| Evidence files | Owner's private Google Drive folder *S.I.R.E. Fleet Evidence 2026-12-05*; SHA-256 hashes listed in the manifest there |
+| Real-phone test (Android 17) | NOT RUN: still needs the owner's phone |
+| Release | HOLD |
+<!-- SIRE-FLEET-STATUS:END -->
+
 PRISMAFLOW Studio is an accessible colouring PWA built for a wide range of users and access needs. **Verification snapshot:** the repository records all 16 core features as operational with `pnpm run verify` passing on 2026-05-16. That result is historical evidence for that verified state, not a timeless guarantee for later commits.
 
 ## Confirmed Built Features
