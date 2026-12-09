@@ -1,13 +1,13 @@
 # PRISMAFLOW Studio v1.0
 
 <!-- SIRE-FLEET-STATUS:BEGIN -->
-## Current status (5 Dec 2026)
+## Captured status (5 December 2026)
 
 _This section is generated from the repository and from a cloud capture run. It replaces older status text and is not a release certificate._
 
 | Item | Status |
 |---|---|
-| Latest commit on `main` | `92750e7` (2026-09-27): docs: scope verification claims to dated evidence |
+| Main at this capture | `92750e7` (2026-09-27): docs: scope verification claims to dated evidence |
 | Stack | react + vite |
 | Version (package.json) | 0.0.1 |
 | Open pull requests | 1. Newest: #15 2026-07-18 ci: add permanent PR and main verification |
@@ -17,6 +17,10 @@ _This section is generated from the repository and from a cloud capture run. It 
 | Real-phone test (Android 17) | NOT RUN: still needs the owner's phone |
 | Release | HOLD |
 <!-- SIRE-FLEET-STATUS:END -->
+
+**Repository tip (6 December 2026, 10:53 am AWST):** `origin/main` is `3d0cf59` — docs: refresh README status from 5 Dec 2026 cloud capture (#16). The capture above stays on 5 December 2026.
+
+**Build measured 9 December 2026** with `pnpm run build` (pnpm 10.33.4): JS 324.08 kB (gzip 97.21 kB), CSS 87.21 kB (gzip 14.58 kB), precache 21 entries (470.09 KiB). That is a production build only. `pnpm run verify` (typecheck, build, e2e, a11y) was not re-run, and the 16-feature table remains the 16 May 2026 snapshot.
 
 PRISMAFLOW Studio is an accessible colouring PWA built for a wide range of users and access needs. **Verification snapshot:** the repository records all 16 core features as operational with `pnpm run verify` passing on 2026-05-16. That result is historical evidence for that verified state, not a timeless guarantee for later commits.
 
